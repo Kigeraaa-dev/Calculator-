@@ -1,4 +1,4 @@
-// Simple Calculator Logic
+// Kigeraaa Calculator Logic
 (() => {
   const displayEl = document.getElementById('display');
   const buttons = Array.from(document.querySelectorAll('.btn'));
